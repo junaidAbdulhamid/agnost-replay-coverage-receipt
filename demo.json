@@ -1,0 +1,22 @@
+{
+  "manifest": [
+    {"id": "clay-gallery-hours", "revision": "r3", "intent": "must_fix"},
+    {"id": "family-pass", "revision": "r1", "intent": "must_keep"},
+    {"id": "large-print-map", "revision": "r2", "intent": "must_keep"},
+    {"id": "quiet-hour", "revision": "r2", "intent": "must_keep"},
+    {"id": "sketching-policy", "revision": "r1", "intent": "must_keep"}
+  ],
+  "baseline": [
+    {"id": "quiet-hour", "revision": "r2", "result": "PASS"},
+    {"id": "clay-gallery-hours", "revision": "r3", "result": "FAIL"},
+    {"id": "sketching-policy", "revision": "r1", "result": "PASS"},
+    {"id": "family-pass", "revision": "r1", "result": "PASS"},
+    {"id": "large-print-map", "revision": "r2", "result": "PASS"}
+  ],
+  "candidate": [
+    {"id": "clay-gallery-hours", "revision": "r3", "result": "PASS"},
+    {"id": "family-pass", "revision": "r1", "result": "PASS"},
+    {"id": "large-print-map", "revision": "r2", "result": "FAIL"},
+    {"id": "quiet-hour", "revision": "r1", "result": "PASS"}
+  ]
+}
